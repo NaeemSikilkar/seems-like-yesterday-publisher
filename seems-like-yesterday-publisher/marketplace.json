@@ -1,0 +1,29 @@
+{
+  "name": "seems-like-yesterday-plugins",
+  "displayName": "Seems Like Yesterday",
+  "description": "Personal publishing workflow for Seems Like Yesterday Facebook Pages.",
+  "owner": {
+    "name": "Naeem Sikilkar"
+  },
+  "plugins": [
+    {
+      "name": "seems-like-yesterday-publisher",
+      "source": "./seems-like-yesterday-publisher",
+      "displayName": "Seems Like Yesterday \u2014 Facebook Publisher",
+      "description": "Prepare and publish approved historical photo posts to selected Facebook Pages through the Antigem Meta Business Suite tools.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Naeem Sikilkar"
+      },
+      "keywords": [
+        "facebook",
+        "pages",
+        "publisher",
+        "scheduling",
+        "seems-like-yesterday",
+        "antigem"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

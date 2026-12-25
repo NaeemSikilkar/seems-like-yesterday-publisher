@@ -1,0 +1,22 @@
+{
+  "name": "seems-like-yesterday-publisher",
+  "displayName": "Seems Like Yesterday \u2014 Facebook Publisher",
+  "version": "0.1.0",
+  "description": "A personalised Antigem skill plugin for publishing approved Seems Like Yesterday image-and-caption posts to selected Facebook Pages, with scheduling and per-Page reporting. Requires the Antigem Meta Suite Page Management plugin.",
+  "author": {
+    "name": "Naeem Sikilkar"
+  },
+  "keywords": [
+    "facebook",
+    "pages",
+    "publisher",
+    "scheduling",
+    "antigem"
+  ],
+  "suggestedPrompts": [
+    "Set up my five Facebook Pages for Seems Like Yesterday",
+    "Schedule this approved photo post to all five selected Pages",
+    "Show me the publishing queue and per-Page results"
+  ],
+  "license": "MIT"
+}
