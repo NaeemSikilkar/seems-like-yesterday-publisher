@@ -1,8 +1,0 @@
-{
-  "manifest_version": 3,
-  "id": "seems-like-yesterday-publisher",
-  "name": "Seems Like Yesterday Publisher",
-  "version": "0.2.0",
-  "description": "A skill-only Antigem workflow for distributing approved Seems Like Yesterday photo posts to selected Facebook Pages through the separate Meta Suite Page Management plugin.",
-  "skills": "skills"
-}
